@@ -1,0 +1,28 @@
+DIRECTIONS:
+For each of these two questions, please write **two to three** sentences as an answer.
+You may **not** use an LLM to write these answers, but there is also not a single correct answer.
+Each partner should answer questions independently, but it is OK if your answers are similar.
+
+Partner 1: Jason He
+
+Question 1 (1 point):
+What aspect of implementing the Ants project did you find the most challenging? (e.g. Was it a particular Ant, the size of the project, etc.)
+
+I found implementing the places the most dificult as it was at the start and set up a lot of the foundation for this game when I was struggling on the logic behind it. As for the ants, I struggled initially but as I got the gist of it, it became fun creating new ants that inherited from other ants!
+Question 2 (1 point):
+This project has you extending an existing codebase rather than writing from scratch. What was different (harder or easier) about reading and modifying someone else's code compared to writing your own?
+
+Extending from an existing codebase was difficult as I had to understand all the existing code to modify, but it was an experience that will prepare me for future programming. At the same time, it was also easier at times because it gave me a template of what to do and was overall a great learning experience.
+
+
+Partner 2: **INSERT FULL NAME**
+
+Question 1 (1 point):
+What aspect of implementing the Ants project did you find the most challenging? (e.g. Was it a particular Ant, the size of the project, etc.)
+
+[Write your responses here]
+
+Question 2 (1 point):
+This project has you extending an existing codebase rather than writing from scratch. What was different (harder or easier) about reading and modifying someone else's code compared to writing your own?
+
+[Write your responses here]
